@@ -1,0 +1,10 @@
+C:\Users\thiba\Downloads\mmp tool\bin\Debug\net472\MMPTool.exe.config
+C:\Users\thiba\Downloads\mmp tool\bin\Debug\net472\MMPTool.exe
+C:\Users\thiba\Downloads\mmp tool\bin\Debug\net472\MMPTool.pdb
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.csproj.AssemblyReference.cache
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.MainForm.resources
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.csproj.GenerateResource.cache
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.csproj.CoreCompileInputs.cache
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.exe
+C:\Users\thiba\Downloads\mmp tool\obj\Debug\net472\MMPTool.pdb
